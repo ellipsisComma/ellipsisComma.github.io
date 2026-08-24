@@ -11,13 +11,14 @@ document.head.appendChild(document.createElement(`style`)).textContent = `
 	position: fixed;
 	inset-block-end: 0.6rem;
 	inset-inline-start: 50%;
-	z-index: 2;
+	z-index: 3;
 	display: grid;
 	place-content: center;
 	padding: 0.5rem;
 	text-align: center;
 	font-size: 2rem;
 	font-family: unset;
+	color: coral;
 	background-color: unset;
 	border-width: var(--line-width);
 	border-style: solid;
@@ -94,7 +95,7 @@ carciniseButton.ariaLabel = `Carcinise page text`;
 carciniseButton.type = `button`;
 carciniseButton.hidden = true;
 carciniseButton.appendChild(document.createElement(`span`)).textContent = `🦀`;
-document.body.appendChild(carciniseButton);
+document.querySelector(`main`).appendChild(carciniseButton);
 
 // when tab or window is fully hidden reveal button
 window.addEventListener(`visibilitychange`, () => {

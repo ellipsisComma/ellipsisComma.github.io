@@ -239,6 +239,8 @@ main {
 }
 footer {
 	--delay: var(--delay-final);
+	position: relative;
+	z-index: -1;
 	margin-block-start: 1.5rem;
 	padding-block: 1.5rem;
 	padding-inline: var(--structure-padding);
