@@ -12,8 +12,8 @@ document.head.appendChild(document.createElement(`style`)).textContent = `
 	inset-block-end: 0.6rem;
 	inset-inline-start: 50%;
 	z-index: 2;
-	display: flex;
-	align-items: center;
+	display: grid;
+	place-content: center;
 	padding: 0.5rem;
 	text-align: center;
 	font-size: 2rem;
@@ -36,7 +36,7 @@ document.head.appendChild(document.createElement(`style`)).textContent = `
 	background-color: color(from var(--accent-colour) srgb r g b / 0.15);
 }
 #carcinise:hover > span {
-	transform: scale(1.2);
+	font-size: 1.2em;
 }
 #carcinise, #carcinise > span {
 	transform-origin: center;
@@ -59,8 +59,7 @@ document.head.appendChild(document.createElement(`style`)).textContent = `
 		inset-inline-start: 10%;
 	}
 	100% {
-		inset-inline-start: 0;
-		opacity: 0;
+		inset-inline-start: -10%;
 	}
 }
 @keyframes scuttle-inner {
@@ -91,7 +90,7 @@ document.head.appendChild(document.createElement(`style`)).textContent = `
 // button
 const carciniseButton = document.createElement(`button`);
 carciniseButton.id = `carcinise`;
-carciniseButton.ariaLabel = `Carcinise`;
+carciniseButton.ariaLabel = `Carcinise page text`;
 carciniseButton.type = `button`;
 carciniseButton.hidden = true;
 carciniseButton.appendChild(document.createElement(`span`)).textContent = `🦀`;
